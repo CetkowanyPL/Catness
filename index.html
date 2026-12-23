@@ -311,6 +311,81 @@ nav a:hover {
     opacity: 0.85;
 }
 
+/* TEMPORARY HOLIDAY WISHES — remove this block after the holidays. */
+.holiday-wishes {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 26px;
+    padding: clamp(22px, 4vw, 36px);
+    color: #fffdf1;
+    background:
+        radial-gradient(circle at 88% 18%, rgba(255, 216, 77, 0.2), transparent 13rem),
+        linear-gradient(120deg, rgba(20, 54, 37, 0.94), rgba(33, 75, 49, 0.84));
+    border: 1px solid rgba(255, 216, 77, 0.55);
+    border-radius: 18px;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+.holiday-wishes::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 230px;
+    height: 230px;
+    right: -80px;
+    bottom: -155px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 50%;
+    box-shadow: 0 0 0 24px rgba(255, 255, 255, 0.025), 0 0 0 52px rgba(255, 255, 255, 0.02);
+}
+.holiday-copy { max-width: 700px; }
+.holiday-kicker {
+    margin-bottom: 8px;
+    color: #ffe28a;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+}
+.holiday-wishes h2 {
+    margin: 0 0 10px;
+    font-size: clamp(27px, 4vw, 40px);
+    line-height: 1.1;
+}
+.holiday-message {
+    max-width: 62ch;
+    color: rgba(255, 253, 241, 0.9);
+    font-size: 15px;
+    line-height: 1.7;
+}
+.holiday-signature {
+    margin-top: 15px;
+    color: #ffe28a;
+    font-size: 13px;
+    font-weight: 700;
+}
+.holiday-art {
+    display: grid;
+    place-items: center;
+    flex: 0 0 112px;
+    width: 112px;
+    height: 112px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.09);
+    font-size: 50px;
+    transform: rotate(4deg);
+}
+@media (max-width: 600px) {
+    .holiday-wishes { align-items: flex-start; }
+    .holiday-art { flex-basis: 74px; width: 74px; height: 74px; border-radius: 20px; font-size: 34px; }
+}
+/* END TEMPORARY HOLIDAY WISHES */
+
 /* FOOTER */
 footer {
     margin-top: 28px;
@@ -449,6 +524,21 @@ body.mobile footer {
             </div>
         </div>
     </section>
+
+    <!-- TEMPORARY HOLIDAY WISHES: remove this section after the holidays. -->
+    <section class="holiday-wishes" aria-labelledby="holidayTitle">
+        <div class="holiday-copy">
+            <p class="holiday-kicker">🎄 Świąteczne życzenia od Catnessa</p>
+            <h2 id="holidayTitle">Wesołych Świąt!</h2>
+            <p class="holiday-message">
+                Niech te Święta przyniosą Wam spokój, ciepło bliskich i mnóstwo radości.
+                Życzę Wam chwili odpoczynku, pięknych wspomnień i szczęśliwego Nowego Roku.
+            </p>
+            <p class="holiday-signature">— Adrian, twórca Catnessa</p>
+        </div>
+        <div class="holiday-art" aria-hidden="true">🎁</div>
+    </section>
+    <!-- END TEMPORARY HOLIDAY WISHES -->
 
     <section class="section" id="about">
         <h2>O Catness OS</h2>
